@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FOOTIQ | Football Quiz</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="favicon.png">
+</head>
+<body>
+
+  <header class="header">
+    <div class="brand">FOOTIQ<span>.</span></div>
+    <a href="#about" class="about-link">About Us</a>
+  </header>
+
+  <main class="hero" id="home">
+
+    <div class="stickers">
+      <img src="images/football.png" class="sticker ball" alt="Football">
+      <img src="images/trophy.png" class="sticker trophy" alt="Trophy">
+      <img src="images/boot.png" class="sticker boot" alt="Boot">
+      <img src="images/cards.png" class="sticker cards" alt="Cards">
+    </div>
+
+    <div class="hero-label">THE ULTIMATE FOOTBALL QUIZ</div>
+    <h1 class="hero-title">FOOTIQ</h1>
+    <p class="hero-subtitle">How much do you really know about football?</p>
+    <p class="hero-description">50 Questions. 4 Options. One Football Mind.</p>
+
+    <button class="start-button" id="startBtn">
+      Start Quiz <span>→</span>
+    </button>
+
+<div class="feature-grid">
+
+  <div class="feature-card">
+    <div class="feature-icon">⚽</div>
+    <h3>Football Trivia</h3>
+    <p>Challenge your football knowledge.</p>
+  </div>
+
+  <div class="feature-card">
+    <div class="feature-icon">✦</div>
+    <h3>Instant Feedback</h3>
+    <p>Know immediately if you're right.</p>
+  </div>
+
+  <div class="feature-card">
+    <div class="feature-icon">🏆</div>
+    <h3>Final Score</h3>
+    <p>Check your performance at the end.</p>
+  </div>
+
+</div>
+
+    <div class="hero-footer">TEST YOUR FOOTBALL KNOWLEDGE</div>
+  </main>
+
+  <section class="quiz-section" id="quiz">
+
+    <div class="quiz-top">
+      <span id="questionNumber">QUESTION 01 / 03</span>
+      <span id="progressPercent">0%</span><button id="soundButton" class="sound-button">
+        <span id="liveScore">SCORE: 0</span>
+  🔊 Sound ON
+</button>
+    </div>
+
+    <div class="progress-track">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+
+    <div class="question-card">
+      <div class="question-tag" id="questionCategory">WORLD CUP</div>
+      <h2 id="questionText"></h2>
+
+      <div class="options" id="options"></div>
+
+      <div class="feedback" id="feedback"></div>
+
+      <button class="next-button" id="nextButton" disabled>
+        Next Question →
+      </button>
+    </div>
+
+  </section>
+<section class="about-section" id="about">
+
+  <div class="about-label">GET TO KNOW US</div>
+
+  <h2>ABOUT <span>FOOTIQ</span></h2>
+
+  <p class="about-intro">
+    More than just a quiz.
+    A challenge for those who truly understand football.
+  </p>
+
+  <div class="about-description">
+    FOOTIQ is an interactive football quiz designed
+    to challenge your knowledge of the beautiful game.
+    From legendary World Cup moments to iconic players
+    and historic clubs, every question brings a new challenge.
+  </div>
+
+  <div class="about-stats">
+
+    <div class="about-stat">
+      <strong>50</strong>
+      <span>QUESTIONS</span>
+    </div>
+
+    <div class="about-stat">
+      <strong>05</strong>
+      <span>TOPICS</span>
+    </div>
+
+    <div class="about-stat">
+      <strong>04</strong>
+      <span>OPTIONS</span>
+    </div>
+
+  </div>
+
+  <div class="about-divider"></div>
+
+  <div class="about-creator">
+    <span class="creator-label">THE CREATOR</span>
+    <h3>Moein Design.</h3>
+    <p>
+      Built for football fans who love the game
+      and enjoy testing what they know.
+    </p>
+  </div>
+
+</section>
+<footer class="site-footer">
+
+  <div class="footer-main">
+
+    <div class="footer-brand">
+      <div class="footer-logo">FOOTIQ<span>.</span></div>
+
+      <p>
+        Test your football knowledge.
+        Challenge your mind. Prove your passion.
+      </p>
+    </div>
+
+    <div class="footer-links">
+      <h3>EXPLORE</h3>
+
+      <a href="#home">Home</a>
+      <a href="#quiz">Quiz</a>
+      <a href="#about">About Us</a>
+    </div>
+
+    <div class="footer-social">
+      <h3>FOLLOW US</h3>
+
+      <p>More football. More knowledge.</p>
+<div class="social-links">
+  <a href="https://www.instagram.com/moein.design_?gwpx=MWhkdnVxNzA4aHJ2eQ==" target="_blank">Instagram</a>
+  <a href="https://t.me/MOEIN_DESIGN1" target="_blank">Telegram</a>
+</div>    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2026 FOOTIQ. All rights reserved.</span>
+    <span>MADE FOR FOOTBALL FANS</span>
+  </div>
+
+</footer>
+  <script src="script.js"></script>
+</body>
+</html>
